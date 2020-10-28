@@ -1,5 +1,5 @@
 # Develop on your own branch
-1. Create your own branch labelled "dev/<your initials"
+1. Create your own branch labelled `dev/<your initials>`
 2. Code and make changes on this branch!
 
 # Submitting Code
