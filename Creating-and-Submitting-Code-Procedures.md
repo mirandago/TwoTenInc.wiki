@@ -14,4 +14,4 @@
 4. After getting the "lgtm" from two team members, message the `#code-reviews` channel that you'll be merging to main branch!
 5. Hooray! You're done :) 
 
-* This procedure will be verified using branch protection
+*This procedure will be verified using branch protection
