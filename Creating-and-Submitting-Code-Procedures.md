@@ -13,3 +13,5 @@
 3. Get at least two other team members to sign off on your pull request and do a code review. Message the `#code-reviews` channel on Slack with your PR.
 4. After getting the "lgtm" from two team members, message the `#code-reviews` channel that you'll be merging to main branch!
 5. Hooray! You're done :) 
+
+* This procedure will be verified using branch protection
