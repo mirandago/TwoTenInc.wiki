@@ -10,3 +10,9 @@ Since we are creating a chrome extension, there were specific changes we had to 
 1. Within the TwoTwnInc folder, run `npx serve`. This should create a server to run the application on http://localhost:5000
 2. In a separate process/terminal, within the TwoTenInc folder, run `./node_modules/.bin/cypress open`. This should begin Cypress.
 3. Within Cypress, choose the test file you want to run!
+
+# For automated testing
+1. In each test file, make sure to include one test that fails if you want a screenshot of the results.
+2. In package.json, change the path `cypress/integration/chrome_tests/*` for "cy:run" to a desired testing file or folder.
+3. On the command line, go to the extension folder
+4. Install package `npm install --save-dev start-server-and-test`, then use `npm run test` to run headless test. 
