@@ -13,6 +13,6 @@ Since we are creating a chrome extension, there were specific changes we had to 
 
 # Automated Tests
 1. In each test file, make sure to include one test that fails if you want a screenshot of results.
-2. In package.json, change the path `cypress/integration/chrome_tests/*` for <span style="color: blue;">cy:run</span> to a desired testing file or folder.
+2. In package.json, change the path `cypress/integration/chrome_tests/*` for <p style="color:blue;">cy:run</p> to a desired testing file or folder.
 3. On the command line, go to the extension folder
 4. Install package `npm install --save-dev start-server-and-test`, then use `npm run test` to run headless test. 
