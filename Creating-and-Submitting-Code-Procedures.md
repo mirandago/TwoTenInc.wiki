@@ -2,6 +2,7 @@
 1. Create your own branch labelled `dev/<your initials>`
 2. Code and make changes on this branch!
 3. Before creating a pull request, run `./node_modules/.bin/eslint .` Run with `--fix` to try to automatically fix errors.
+*Style guidelines will be enforced by eslint through Github actions.
 
 # Creating a pull request
 * Include a short description of your changes
